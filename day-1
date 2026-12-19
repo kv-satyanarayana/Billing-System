@@ -1,1 +1,15 @@
-day-1
+Day-1,
+What I have Learned,
+Compenents of Computer
+1. Cpu(ALU, CU, REGISTER)
+2. Memory(Ram, ROM, Cache)
+3. Bus
+5. Sockets
+6. Web Server
+
+Docker Introduction
+and done setup in the docker.
+
+- WSL = Platform that runs Linux on Windows.
+- Ubuntu = Linux operating system running inside WSL.
+- Docker = Tool that can use this Linux environment to run containers.
